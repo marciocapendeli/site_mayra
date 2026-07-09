@@ -372,3 +372,32 @@ footer p{
     }
 
 }
+/* ==========================
+   AVISO DO SITE
+========================== */
+
+.aviso-site{
+    background:#C9A227;
+    color:#fff;
+    text-align:center;
+    padding:12px;
+    font-weight:bold;
+    font-size:16px;
+    animation:pulsar 2s infinite;
+}
+
+@keyframes pulsar{
+
+    0%{
+        opacity:1;
+    }
+
+    50%{
+        opacity:.55;
+    }
+
+    100%{
+        opacity:1;
+    }
+
+}
